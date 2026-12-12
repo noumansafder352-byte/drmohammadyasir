@@ -110,7 +110,10 @@ export function HeroSection() {
           <div className="lg:w-[52%] xl:w-[54%]">
             <h1
               id="hero-title"
-              className="text-[clamp(3rem,1.5rem+4vw,5.25rem)] font-semibold leading-[0.98] tracking-[-0.02em] text-white"
+              // From lg up the portrait is sized by viewport height, so the headline is capped by
+              // height as well (8.85svh ≈ portrait height / 9.5). This keeps the two in proportion on
+              // short/wide or display-scaled laptops instead of the headline wrapping to four lines.
+              className="text-[clamp(3rem,1.5rem+4vw,5.25rem)] lg:text-[clamp(2.75rem,min(1.5rem+4vw,8.85svh),5.25rem)] font-semibold leading-[0.98] tracking-[-0.02em] text-white"
             >
               {HEADLINE.map((line) => (
                 <span key={line} className="block">
@@ -135,7 +138,7 @@ export function HeroSection() {
               ))}
             </h1>
 
-            <div className="mt-9">
+            <div className="mt-9 lg:mt-[clamp(1.5rem,4svh,2.25rem)]">
               <motion.p
                 {...enter(1.45, 10)}
                 className="max-w-[34rem] text-[1.0625rem] leading-[1.75] text-white/85 md:text-lg"
@@ -148,7 +151,7 @@ export function HeroSection() {
 
             <motion.div
               {...enter(1.6)}
-              className="mt-10 flex flex-col gap-4 sm:flex-row sm:flex-wrap sm:items-center"
+              className="mt-10 lg:mt-[clamp(1.75rem,4.5svh,2.5rem)] flex flex-col gap-4 sm:flex-row sm:flex-wrap sm:items-center"
             >
               <MagneticButton strength={6} className="w-full sm:w-auto">
                 <a
@@ -244,7 +247,7 @@ export function HeroSection() {
                 fill
                 preload
                 sizes="(min-width: 1024px) 44vw, 80vw"
-                className="object-contain object-bottom[mask-image:linear-gradient(to_bottom,black_80%,transparent)] lg:[mask-image:linear-gradient(to_bottom,black_88%,rgb(0_0_0/0.6))]"
+                className="object-contain object-bottom [mask-image:linear-gradient(to_bottom,black_80%,transparent)] lg:[mask-image:linear-gradient(to_bottom,black_88%,rgb(0_0_0/0.6))]"
               />
             </motion.div>
           </motion.div>
