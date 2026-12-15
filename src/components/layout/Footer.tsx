@@ -14,7 +14,10 @@ function FooterLink({ href, children }: { href: string; children: string }) {
       href={href}
       className="group inline-flex items-center text-white/80 transition-colors duration-300 hover:text-white"
     >
-      <span aria-hidden className="mr-0 h-px w-0 bg-cyan transition-all duration-300 ease-out-soft group-hover:mr-2 group-hover:w-3" />
+      <span
+        aria-hidden
+        className="mr-0 h-px w-0 bg-cyan transition-all duration-300 ease-out-soft group-hover:mr-2 group-hover:w-3"
+      />
       {children}
     </Link>
   );
@@ -22,7 +25,10 @@ function FooterLink({ href, children }: { href: string; children: string }) {
 
 function ColumnTitle({ id, children }: { id?: string; children: string }) {
   return (
-    <h2 id={id} className="font-display text-lg font-semibold tracking-[-0.01em] text-white">
+    <h2
+      id={id}
+      className="font-display text-lg font-semibold tracking-[-0.01em] text-white"
+    >
       {children}
       <span aria-hidden className="mt-3 flex items-center gap-1.5">
         <span className="h-[3px] w-8 rounded-full bg-cyan" />
@@ -59,12 +65,16 @@ export function Footer() {
         {/* Columns */}
         <div className="grid gap-12 py-16 sm:grid-cols-2 lg:flex lg:justify-between lg:gap-12">
           <div className="sm:col-span-2 lg:max-w-sm">
-            <Link href="/" aria-label={`${DOCTOR.shortName} – home`} className="inline-block w-[220px] sm:w-[240px]">
+            <Link
+              href="/"
+              aria-label={`${DOCTOR.shortName} – home`}
+              className="inline-block w-[220px] sm:w-[240px]"
+            >
               <Logo variant="white" className="w-full" />
             </Link>
             <p className="mt-7 max-w-sm leading-relaxed text-white/75">
-              {DOCTOR.fullName} is a qualified Medical Specialist committed to professional medical consultation and
-              patient-focused healthcare.
+              {DOCTOR.fullName} is a qualified Medical Specialist committed to
+              professional medical consultation and patient-focused healthcare.
             </p>
             <SocialIcons variant="large" className="mt-8" />
           </div>
@@ -101,7 +111,10 @@ export function Footer() {
                 title="Open in Google Maps"
                 className="group flex items-start gap-3"
               >
-                <MapPin aria-hidden className="mt-1 size-4 shrink-0 text-cyan" />
+                <MapPin
+                  aria-hidden
+                  className="mt-1 size-4 shrink-0 text-cyan"
+                />
                 <span className="leading-relaxed text-white/80 transition-colors duration-300 group-hover:text-white">
                   {CONTACT.addressLines.map((line) => (
                     <span key={line} className="block">
@@ -110,7 +123,10 @@ export function Footer() {
                   ))}
                 </span>
               </a>
-              <a href={CONTACT.phoneHref} className="group mt-4 flex items-center gap-3">
+              <a
+                href={CONTACT.phoneHref}
+                className="group mt-4 flex items-center gap-3"
+              >
                 <Phone aria-hidden className="size-4 shrink-0 text-cyan" />
                 <span className="text-white/80 transition-colors duration-300 group-hover:text-white">
                   {CONTACT.phoneDisplay}

@@ -83,7 +83,7 @@ export function DoctorProfileSection() {
               className="mt-9 space-y-5 text-[1.0625rem] leading-relaxed text-charcoal/80"
             >
               <p>
-                With over 30+ years of experience in military and clinical
+                With over 36+ years of experience in military and clinical
                 medicine, {DOCTOR.fullName} brings extensive professional
                 experience and specialist medical knowledge to patient care. His
                 background includes serving as a Classified Medical Specialist

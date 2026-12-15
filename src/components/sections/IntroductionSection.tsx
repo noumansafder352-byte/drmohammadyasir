@@ -41,12 +41,16 @@ export function IntroductionSection() {
               viewBox="0 0 100 100"
               className="pointer-events-none absolute -right-10 -top-10 size-56 text-white/[0.06]"
             >
-              <path d="M38 8h24v30h30v24H62v30H38V62H8V38h30z" fill="currentColor" />
+              <path
+                d="M38 8h24v30h30v24H62v30H38V62H8V38h30z"
+                fill="currentColor"
+              />
             </svg>
 
             <span aria-hidden className="relative block h-px w-12 bg-cyan" />
             <p className="relative mt-8 max-w-[17ch] font-serif text-[2.2rem] font-medium italic leading-[1.12] text-white sm:text-[2.8rem]">
-              Your health deserves experienced medical attention and personalised care.
+              Your health deserves experienced medical attention and
+              personalised care.
             </p>
 
             <EcgLine className="relative -mx-8 mt-auto h-24 w-[calc(100%+4rem)] text-white/35 sm:-mx-10 sm:w-[calc(100%+5rem)]" />
@@ -60,13 +64,21 @@ export function IntroductionSection() {
               Dedicated to Your Health and Well-Being
             </h2>
           </Reveal>
-          <Reveal delay={0.08} className="mt-8 space-y-5 text-[1.0625rem] leading-relaxed text-charcoal/80">
+          <Reveal
+            delay={0.08}
+            className="mt-8 space-y-5 text-[1.0625rem] leading-relaxed text-charcoal/80"
+          >
             <p>
-              {DOCTOR.fullName} is a qualified Medical Specialist with over 30+ years of experience in military and clinical medicine and a distinguished background in healthcare. His professional experience includes serving as a Classified Medical Specialist at PEMH and former Personal Physician to the President of Pakistan.
+              {DOCTOR.fullName} is a qualified Medical Specialist with over 36+
+              years of experience in military and clinical medicine and a
+              distinguished background in healthcare. His professional
+              experience includes serving as a Classified Medical Specialist at
+              PEMH and former Personal Physician to the President of Pakistan.
             </p>
             <p>
-              With a patient-focused approach, he provides professional medical consultations, careful clinical
-              assessments, and healthcare guidance to support better health outcomes.
+              With a patient-focused approach, he provides professional medical
+              consultations, careful clinical assessments, and healthcare
+              guidance to support better health outcomes.
             </p>
           </Reveal>
 
