@@ -34,9 +34,9 @@ export const SOCIAL_LINKS: { platform: "facebook" | "instagram" | "youtube" | "t
 ];
 
 export const CONTACT = {
-  phoneDisplay: "0321 5856333",
-  phoneHref: "tel:+923215856333",
-  phoneInternational: "+92 321 5856333",
+  phoneDisplay: "0300 5977883",
+  phoneHref: "tel:+923005977883",
+  phoneInternational: "+92 300 5977883",
   addressLines: [
     "LG Floor, Avalon Plaza, Mall Road",
     "Adjacent to Cantonment Board Office",
@@ -79,7 +79,7 @@ export const IMAGES = {
 export const SEO = {
   title: "Medical Specialist in Rawalpindi | Dr. Muhammad Yasir",
   description:
-    "Consult Brigadier (R) Dr. Muhammad Yasir, FCPS Medicine, a Classified Medical Specialist in Saddar, Rawalpindi. Call 0321 5856333.",
+    "Consult Brigadier (R) Dr. Muhammad Yasir, FCPS Medicine, a Classified Medical Specialist in Saddar, Rawalpindi. Call 0300 5977883.",
 } as const;
 
 export const SERVICES = [
@@ -252,7 +252,7 @@ export const FAQS = [
   {
     question: "How can I book an appointment?",
     answer:
-      "You can contact the clinic directly at 0321 5856333 to enquire about appointment availability and schedule your consultation.",
+      "You can contact the clinic directly at 0300 5977883 to enquire about appointment availability and schedule your consultation.",
   },
   {
     question: "What medical services are available?",
@@ -272,6 +272,6 @@ export const FAQS = [
   {
     question: "Can I contact the clinic before visiting?",
     answer:
-      "Yes. You can call 0321 5856333 to enquire about consultation timings, appointment availability, and other clinic-related information.",
+      "Yes. You can call 0300 5977883 to enquire about consultation timings, appointment availability, and other clinic-related information.",
   },
 ] as const;
