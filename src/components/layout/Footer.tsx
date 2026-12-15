@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowUp, MapPin } from "lucide-react";
+import { ArrowUp, MapPin, Phone } from "lucide-react";
 import { Logo } from "@/components/ui/Logo";
 import { SocialIcons } from "@/components/ui/SocialIcons";
 import { MAIN_NAV, PAGES, SECTION_IDS } from "@/lib/navigation";
@@ -108,6 +108,12 @@ export function Footer() {
                       {line}
                     </span>
                   ))}
+                </span>
+              </a>
+              <a href={CONTACT.phoneHref} className="group mt-4 flex items-center gap-3">
+                <Phone aria-hidden className="size-4 shrink-0 text-cyan" />
+                <span className="text-white/80 transition-colors duration-300 group-hover:text-white">
+                  {CONTACT.phoneDisplay}
                 </span>
               </a>
             </address>
