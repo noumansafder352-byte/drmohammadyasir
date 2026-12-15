@@ -62,9 +62,7 @@ export function IntroductionSection() {
           </Reveal>
           <Reveal delay={0.08} className="mt-8 space-y-5 text-[1.0625rem] leading-relaxed text-charcoal/80">
             <p>
-              {DOCTOR.fullName} is a qualified Medical Specialist with a distinguished background in clinical
-              medicine and healthcare. His professional experience includes serving as a Classified Medical Specialist
-              at PEMH and former Personal Physician to the President of Pakistan.
+              {DOCTOR.fullName} is a qualified Medical Specialist with over 30+ years of experience in military and clinical medicine and a distinguished background in healthcare. His professional experience includes serving as a Classified Medical Specialist at PEMH and former Personal Physician to the President of Pakistan.
             </p>
             <p>
               With a patient-focused approach, he provides professional medical consultations, careful clinical

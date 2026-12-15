@@ -9,7 +9,9 @@
  * (e.g. NEXT_PUBLIC_SITE_URL=https://www.your-domain.com npm run build)
  * so canonical URLs, Open Graph URLs and the sitemap point to the real site.
  */
-export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.example.com").replace(/\/$/, "");
+export const SITE_URL = (
+  process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.example.com"
+).replace(/\/$/, "");
 
 export const DOCTOR = {
   fullName: "Brigadier (R) Dr. Muhammad Yasir",
@@ -26,9 +28,21 @@ export const DOCTOR = {
  * Paste each real profile URL here; while a value is null the icon is
  * shown but is not a link (no invented or guessed profile addresses).
  */
-export const SOCIAL_LINKS: { platform: "facebook" | "instagram" | "youtube" | "tiktok"; label: string; url: string | null }[] = [
-  { platform: "facebook", label: "Facebook", url: "https://www.facebook.com/drmuhammadyasirrwp/" },
-  { platform: "instagram", label: "Instagram", url: "https://www.instagram.com/drmuhammadyasirrwp" },
+export const SOCIAL_LINKS: {
+  platform: "facebook" | "instagram" | "youtube" | "tiktok";
+  label: string;
+  url: string | null;
+}[] = [
+  {
+    platform: "facebook",
+    label: "Facebook",
+    url: "https://www.facebook.com/drmuhammadyasirrwp/",
+  },
+  {
+    platform: "instagram",
+    label: "Instagram",
+    url: "https://www.instagram.com/drmuhammadyasirrwp",
+  },
   { platform: "youtube", label: "YouTube", url: null },
   { platform: "tiktok", label: "TikTok", url: null },
 ];
@@ -45,7 +59,8 @@ export const CONTACT = {
   addressFull:
     "LG Floor, Avalon Plaza, Mall Road, Adjacent to Cantonment Board Office, Saddar, Rawalpindi, Pakistan.",
   addressShort: "Avalon Plaza, Mall Road, Saddar, Rawalpindi",
-  street: "LG Floor, Avalon Plaza, Mall Road, Adjacent to Cantonment Board Office, Saddar",
+  street:
+    "LG Floor, Avalon Plaza, Mall Road, Adjacent to Cantonment Board Office, Saddar",
   locality: "Rawalpindi",
   country: "PK",
   directionsUrl:
@@ -85,31 +100,36 @@ export const SEO = {
 export const SERVICES = [
   {
     title: "Diabetes & Hypertension",
-    description: "Medical assessment and management of diabetes, high blood pressure, and related health concerns.",
+    description:
+      "Medical assessment and management of diabetes, high blood pressure, and related health concerns.",
     icon: "heart-pulse",
     image: "/images/services/chronic-care.webp",
   },
   {
     title: "Fever & Respiratory Conditions",
-    description: "Clinical evaluation of fever, cough, chest-related complaints, and respiratory symptoms.",
+    description:
+      "Clinical evaluation of fever, cough, chest-related complaints, and respiratory symptoms.",
     icon: "thermometer",
     image: "/images/services/fever-respiratory.webp",
   },
   {
     title: "Joint & Musculoskeletal Disorders",
-    description: "Medical assessment of joint pain and related musculoskeletal health concerns.",
+    description:
+      "Medical assessment of joint pain and related musculoskeletal health concerns.",
     icon: "bone",
     image: "/images/services/diagnosis.webp",
   },
   {
     title: "Blood Disorders",
-    description: "Clinical assessment and medical guidance for various blood-related disorders.",
+    description:
+      "Clinical assessment and medical guidance for various blood-related disorders.",
     icon: "droplet",
     image: "/images/services/blood-disorders.webp",
   },
   {
     title: "Kidney & Gastrointestinal Diseases",
-    description: "Medical consultation for kidney conditions, stomach disorders, and digestive health concerns.",
+    description:
+      "Medical consultation for kidney conditions, stomach disorders, and digestive health concerns.",
     icon: "stethoscope",
     image: "/images/services/kidney-gastro.webp",
   },
@@ -128,6 +148,51 @@ export const SERVICES = [
  */
 export const CONDITIONS = [
   {
+    title: "Complex & Multi System Disorders",
+    description: "Assessment of complex and multiple medical conditions.",
+    icon: "microscope",
+  },
+  {
+    title: "Thyroid & Other Endocrinological Conditions",
+    description: "Evaluation and management of thyroid and hormone-related conditions.",
+    icon: "activity",
+  },
+  {
+    title: "Joint Pain & Disorders",
+    description: "Evaluation of joint pain and related disorders.",
+    icon: "bone",
+  },
+  {
+    title: "Chest Diseases",
+    description: "Assessment of chest and respiratory conditions.",
+    icon: "stethoscope",
+  },
+  {
+    title: "Gastrointestinal & Stomach Diseases",
+    description: "Assessment of digestive and stomach disorders.",
+    icon: "pill",
+  },
+  {
+    title: "Cough & Respiratory Conditions",
+    description: "Assessment of cough and breathing-related concerns.",
+    icon: "wind",
+  },
+  {
+    title: "Immune System Disorders",
+    description: "Evaluation of immune-related health conditions.",
+    icon: "shield-plus",
+  },
+  {
+    title: "Fever",
+    description: "Evaluation and assessment of fever-related conditions.",
+    icon: "thermometer",
+  },
+  {
+    title: "Liver Diseases",
+    description: "Evaluation and management of liver conditions.",
+    icon: "flask",
+  },
+  {
     title: "Diabetes (Sugar)",
     description: "Blood sugar assessment and diabetes management.",
     icon: "syringe",
@@ -136,21 +201,6 @@ export const CONDITIONS = [
     title: "High Blood Pressure",
     description: "Blood pressure assessment and hypertension management.",
     icon: "heart-pulse",
-  },
-  {
-    title: "Fever",
-    description: "Evaluation and assessment of fever-related conditions.",
-    icon: "thermometer",
-  },
-  {
-    title: "Cough & Respiratory Conditions",
-    description: "Assessment of cough and breathing-related concerns.",
-    icon: "wind",
-  },
-  {
-    title: "Joint Pain & Disorders",
-    description: "Evaluation of joint pain and related disorders.",
-    icon: "bone",
   },
   {
     title: "Blood Disorders",
@@ -163,29 +213,9 @@ export const CONDITIONS = [
     icon: "bean",
   },
   {
-    title: "Gastrointestinal & Stomach Diseases",
-    description: "Assessment of digestive and stomach disorders.",
-    icon: "pill",
-  },
-  {
-    title: "Liver Diseases",
-    description: "Evaluation and management of liver conditions.",
-    icon: "flask",
-  },
-  {
-    title: "Chest Diseases",
-    description: "Assessment of chest and respiratory conditions.",
-    icon: "stethoscope",
-  },
-  {
-    title: "Immune System Disorders",
-    description: "Evaluation of immune-related health conditions.",
-    icon: "shield-plus",
-  },
-  {
-    title: "Complex Medical Conditions",
-    description: "Assessment of complex and multiple medical conditions.",
-    icon: "microscope",
+    title: "Geriatric Medical Issues",
+    description: "Medical assessment and care for health concerns in older adults.",
+    icon: "hand-heart",
   },
 ] as const;
 
@@ -197,7 +227,8 @@ export const REASONS = [
   },
   {
     title: "Qualified Medical Expertise",
-    description: "MBBS, FCPS Medicine, and CHPE qualifications backed by professional medical training.",
+    description:
+      "MBBS, FCPS Medicine, and CHPE qualifications backed by professional medical training.",
   },
   {
     title: "Personalised Medical Attention",

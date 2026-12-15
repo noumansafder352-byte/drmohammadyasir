@@ -2,10 +2,12 @@
 
 import { motion, useReducedMotion } from "motion/react";
 import {
+  Activity,
   Bean,
   Bone,
   Droplet,
   FlaskConical,
+  HandHeart,
   HeartPulse,
   Microscope,
   Pill,
@@ -35,6 +37,8 @@ const ICONS: Record<(typeof CONDITIONS)[number]["icon"], LucideIcon> = {
   stethoscope: Stethoscope,
   "shield-plus": ShieldPlus,
   microscope: Microscope,
+  activity: Activity,
+  "hand-heart": HandHeart,
 };
 
 const ECG_PATH = "M0 20 H560 L572 20 L582 4 L596 36 L606 10 L614 20 H1200";

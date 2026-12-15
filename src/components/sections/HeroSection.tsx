@@ -29,7 +29,10 @@ export function HeroSection() {
   const finePointer = useFinePointer();
 
   // Scroll: copy lifts away, the portrait sinks slowly, the halo turns.
-  const { scrollYProgress } = useScroll({ target: ref, offset: ["start start", "end start"] });
+  const { scrollYProgress } = useScroll({
+    target: ref,
+    offset: ["start start", "end start"],
+  });
   const copyY = useTransform(scrollYProgress, [0, 1], [0, -90]);
   const copyOpacity = useTransform(scrollYProgress, [0, 0.75], [1, 0]);
   const figureY = useTransform(scrollYProgress, [0, 1], [0, 110]);
@@ -120,12 +123,23 @@ export function HeroSection() {
                   {line.split(" ").map((word, w, words) => {
                     const i = wordIndex++;
                     return (
-                      <span key={word} className="inline-block overflow-hidden pb-[0.12em] align-top">
+                      <span
+                        key={word}
+                        className="inline-block overflow-hidden pb-[0.12em] align-top"
+                      >
                         <motion.span
                           className="inline-block"
-                          initial={from({ y: "110%", rotate: 5, filter: "blur(8px)" })}
+                          initial={from({
+                            y: "110%",
+                            rotate: 5,
+                            filter: "blur(8px)",
+                          })}
                           animate={{ y: "0%", rotate: 0, filter: "blur(0px)" }}
-                          transition={{ duration: 1.25, ease: EASE_OUT, delay: 0.75 + i * 0.075 }}
+                          transition={{
+                            duration: 1.25,
+                            ease: EASE_OUT,
+                            delay: 0.75 + i * 0.075,
+                          }}
                           style={{ transformOrigin: "0% 100%" }}
                         >
                           {word}
@@ -143,9 +157,10 @@ export function HeroSection() {
                 {...enter(1.45, 10)}
                 className="max-w-[34rem] text-[1.0625rem] leading-[1.75] text-white/85 md:text-lg"
               >
-                Consult {DOCTOR.fullName} (MBBS, FCPS Medicine, CHPE), Classified Medical Specialist (PEMH) and
-                former Personal Physician to the President of Pakistan, for expert medical consultation and
-                personalised healthcare you can trust.
+                Consult {DOCTOR.fullName} (MBBS, FCPS Medicine, CHPE),
+                Classified Medical Specialist (PEMH) and former Personal
+                Physician to the President of Pakistan, for expert medical
+                advice, holistic and personalised healthcare you can trust.
               </motion.p>
             </div>
 
@@ -165,17 +180,32 @@ export function HeroSection() {
                   />
                   <span className="relative">Book an Appointment</span>
                   <span className="relative flex size-7 items-center justify-center rounded-full bg-navy text-white transition-transform duration-500 ease-out-soft group-hover:rotate-[-45deg]">
-                    <svg aria-hidden viewBox="0 0 16 16" className="size-3.5" fill="none" stroke="currentColor" strokeWidth="1.8">
-                      <path d="M3 8h10M9 4l4 4-4 4" strokeLinecap="round" strokeLinejoin="round" />
+                    <svg
+                      aria-hidden
+                      viewBox="0 0 16 16"
+                      className="size-3.5"
+                      fill="none"
+                      stroke="currentColor"
+                      strokeWidth="1.8"
+                    >
+                      <path
+                        d="M3 8h10M9 4l4 4-4 4"
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                      />
                     </svg>
                   </span>
                 </a>
               </MagneticButton>
-              <Button href={PAGES.services} variant="outline-light" size="lg" className="w-full sm:w-auto">
+              <Button
+                href={PAGES.services}
+                variant="outline-light"
+                size="lg"
+                className="w-full sm:w-auto"
+              >
                 Explore Medical Services
               </Button>
             </motion.div>
-
           </div>
         </motion.div>
 
@@ -197,7 +227,10 @@ export function HeroSection() {
             style={{ x: haloX, y: haloY, rotate: haloRotate }}
             className="absolute left-1/2 top-[34%] -z-10 aspect-square w-[104%] -translate-x-1/2 -translate-y-1/2"
           >
-            <svg viewBox="0 0 200 200" className="absolute inset-0 size-full -rotate-90 overflow-visible">
+            <svg
+              viewBox="0 0 200 200"
+              className="absolute inset-0 size-full -rotate-90 overflow-visible"
+            >
               <motion.circle
                 cx="100"
                 cy="100"
@@ -207,7 +240,11 @@ export function HeroSection() {
                 strokeWidth="0.35"
                 initial={from({ pathLength: 0 })}
                 animate={{ pathLength: 1 }}
-                transition={{ duration: 2.6, ease: [0.65, 0, 0.35, 1], delay: 0.7 }}
+                transition={{
+                  duration: 2.6,
+                  ease: [0.65, 0, 0.35, 1],
+                  delay: 0.7,
+                }}
               />
               <motion.circle
                 cx="100"
@@ -233,9 +270,17 @@ export function HeroSection() {
           </motion.div>
 
           {/* The doctor: rises into place from beneath the fold. */}
-          <motion.div style={{ x: figureX, y: figureY }} className="absolute inset-0">
+          <motion.div
+            style={{ x: figureX, y: figureY }}
+            className="absolute inset-0"
+          >
             <motion.div
-              initial={from({ opacity: 0, y: 90, scale: 1.04, filter: "blur(14px)" })}
+              initial={from({
+                opacity: 0,
+                y: 90,
+                scale: 1.04,
+                filter: "blur(14px)",
+              })}
               animate={{ opacity: 1, y: 0, scale: 1, filter: "blur(0px)" }}
               transition={{ duration: 1.8, ease: EASE_OUT, delay: 0.55 }}
               style={{ transformOrigin: "50% 100%" }}
