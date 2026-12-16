@@ -71,7 +71,7 @@ export function FinalCTASection() {
 
                 <div className="mt-6">
                   <MagneticButton strength={5} className="w-full">
-                    <Button href={CONTACT.phoneHref} className="w-full">
+                    <Button href={CONTACT.whatsappHref} className="w-full">
                       Book Appointment
                     </Button>
                   </MagneticButton>

@@ -16,6 +16,8 @@ type MobileMenuProps = {
   solid: boolean;
   /** Extra classes for the toggle button only (never the drawer). */
   shiftClassName?: string;
+  /** Called once the drawer has fully slid out after closing. */
+  onExitComplete?: () => void;
 };
 
 const DRAWER_EASE = [0.77, 0, 0.18, 1] as const;
@@ -24,7 +26,7 @@ const DRAWER_EASE = [0.77, 0, 0.18, 1] as const;
  * Site menu for every screen size: a hamburger toggle that opens a drawer
  * sliding in from the left, over a dimmed backdrop.
  */
-export function MobileMenu({ open, onOpenChange, active, solid, shiftClassName = "" }: MobileMenuProps) {
+export function MobileMenu({ open, onOpenChange, active, solid, shiftClassName = "", onExitComplete }: MobileMenuProps) {
   const panelRef = useRef<HTMLDivElement>(null);
   const toggleRef = useRef<HTMLButtonElement>(null);
 
@@ -107,7 +109,7 @@ export function MobileMenu({ open, onOpenChange, active, solid, shiftClassName =
         </span>
       </button>
 
-      <AnimatePresence>
+      <AnimatePresence onExitComplete={onExitComplete}>
         {open && (
           <>
             {/* Backdrop */}
@@ -197,7 +199,9 @@ export function MobileMenu({ open, onOpenChange, active, solid, shiftClassName =
                 className="relative mt-12 space-y-6"
               >
                 <a
-                  href={CONTACT.phoneHref}
+                  href={CONTACT.whatsappHref}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   onClick={close}
                   className="flex h-14 w-full items-center justify-center gap-3 rounded-full bg-white font-display text-base font-semibold text-navy transition-colors duration-300 hover:bg-cyan hover:text-white"
                 >

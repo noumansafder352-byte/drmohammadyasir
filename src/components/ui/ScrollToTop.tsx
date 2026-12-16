@@ -26,8 +26,10 @@ function BookButton({ reduce }: { reduce: boolean }) {
   return (
     <MagneticButton strength={6} mode="attract" radius={30}>
       <a
-        href={CONTACT.phoneHref}
-        aria-label={`Book an appointment – call ${CONTACT.phoneDisplay}`}
+        href={CONTACT.whatsappHref}
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label={`Book an appointment on WhatsApp – ${CONTACT.phoneDisplay} (opens in a new tab)`}
         className="group relative flex h-12 items-center gap-2.5 overflow-hidden rounded-full bg-white py-1.5 pl-1.5 pr-4 font-display text-[0.875rem] font-semibold text-navy shadow-[0_18px_40px_-14px_rgb(5_20_40/0.55)] ring-1 ring-navy/10 transition-[translate,scale] duration-500 ease-out-soft hover:-translate-y-0.5 motion-reduce:hover:translate-y-0 active:scale-95 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cyan sm:h-[3.25rem] sm:pr-5"
       >
         {/* Fill that rises on hover */}
@@ -84,7 +86,7 @@ export function ScrollToTop() {
   };
 
   return (
-    <div className="pointer-events-none fixed bottom-5 right-5 z-40 flex flex-col-reverse items-end gap-3 sm:bottom-8 sm:right-8 sm:gap-4">
+    <div className="pointer-events-none fixed bottom-16 right-5 z-40 flex flex-col-reverse items-end gap-3 sm:bottom-20 sm:right-8 sm:gap-4">
     <AnimatePresence>
       {visible && (
         <motion.div

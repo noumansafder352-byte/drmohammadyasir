@@ -51,6 +51,8 @@ export const CONTACT = {
   phoneDisplay: "0300 5977883",
   phoneHref: "tel:+923005977883",
   phoneInternational: "+92 300 5977883",
+  /** WhatsApp chat on the clinic number, used by every "Book Appointment" button. */
+  whatsappHref: "https://wa.me/923005977883",
   addressLines: [
     "LG Floor, Avalon Plaza, Mall Road",
     "Adjacent to Cantonment Board Office",

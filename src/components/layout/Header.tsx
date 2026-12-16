@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 import { MapPin, Phone } from "lucide-react";
 import { Logo } from "@/components/ui/Logo";
 import { SocialIcons } from "@/components/ui/SocialIcons";
@@ -33,7 +33,14 @@ const NAV_SECTION_IDS = MAIN_NAV.map((n) => n.sectionId);
 
 export function Header() {
   const [scrolled, setScrolled] = useState(false);
-  const [menuOpen, setMenuOpen] = useState(false);
+  const [menuOpen, setMenuOpenState] = useState(false);
+  // True from the moment the menu opens until its drawer has fully slid out.
+  const [menuShown, setMenuShown] = useState(false);
+  const setMenuOpen = useCallback((open: boolean) => {
+    setMenuOpenState(open);
+    if (open) setMenuShown(true);
+  }, []);
+  const onMenuExitComplete = useCallback(() => setMenuShown(false), []);
   const active = useActiveSection(NAV_SECTION_IDS);
 
   useEffect(() => {
@@ -45,7 +52,9 @@ export function Header() {
 
   // "Solid" = white bar with the standard logo. Over the navy hero, or while
   // the navy mobile menu is open, the header stays transparent with the white logo.
-  const solid = scrolled && !menuOpen;
+  // It waits for the drawer to finish sliding out: the solid style's backdrop-blur
+  // would otherwise trap the fixed drawer inside the header and cut it off mid-close.
+  const solid = scrolled && !menuShown;
   const showTopBar = !scrolled && !menuOpen;
   const shift = menuOpen ? "lg:translate-x-[calc(max(0px,(100vw_-_84rem)/2)*-1)]" : "";
 
@@ -109,7 +118,7 @@ export function Header() {
             } ${shift}`}
           />
 
-          <MobileMenu open={menuOpen} onOpenChange={setMenuOpen} active={active} solid={solid} shiftClassName={shift} />
+          <MobileMenu open={menuOpen} onOpenChange={setMenuOpen} active={active} solid={solid} shiftClassName={shift} onExitComplete={onMenuExitComplete} />
 
           <span
             aria-hidden
@@ -140,7 +149,9 @@ export function Header() {
           <div className="hidden lg:block">
             <MagneticButton strength={5}>
               <a
-                href={CONTACT.phoneHref}
+                href={CONTACT.whatsappHref}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="inline-flex h-12 items-center rounded-full bg-teal px-6 font-display text-[0.95rem] font-semibold text-white shadow-[0_10px_24px_-14px_rgb(30_135_155/0.8)] transition-[background-color,translate,box-shadow] duration-500 ease-out-soft hover:bg-deep-teal hover:shadow-[0_16px_30px_-14px_rgb(22_103_131/0.85)] hover:-translate-y-0.5 motion-reduce:hover:translate-y-0"
               >
                 Book Appointment

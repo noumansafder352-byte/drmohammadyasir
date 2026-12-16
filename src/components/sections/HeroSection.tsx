@@ -170,7 +170,9 @@ export function HeroSection() {
             >
               <MagneticButton strength={6} className="w-full sm:w-auto">
                 <a
-                  href={CONTACT.phoneHref}
+                  href={CONTACT.whatsappHref}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="group relative inline-flex min-h-14 w-full items-center justify-center gap-3 overflow-hidden rounded-full bg-white px-8 font-display text-[0.975rem] font-semibold text-navy shadow-[0_18px_40px_-18px_rgb(5_20_40/0.8)] transition-[color,translate] duration-500 ease-out-soft sm:w-auto hover:-translate-y-0.5 motion-reduce:hover:translate-y-0"
                 >
                   {/* Fill rises on hover. */}

@@ -77,7 +77,7 @@ export function MedicalExpertiseSection() {
             <p className="text-[1.0625rem] leading-relaxed text-charcoal/75">
               Professional medical consultation and guidance for various health conditions.
             </p>
-            <Button href={CONTACT.phoneHref} className="mt-7">
+            <Button href={CONTACT.whatsappHref} className="mt-7">
               Book a Consultation
             </Button>
           </Reveal>

@@ -15,7 +15,10 @@ function ClinicMap() {
         src={CONTACT.mapEmbedUrl}
         className="absolute inset-0 h-full w-full border-0"
         loading="lazy"
-        referrerPolicy="no-referrer-when-downgrade"
+        referrerPolicy="strict-origin-when-cross-origin"
+        // Third-party frame: allow only what the map needs (its scripts, and
+        // "View larger map" opening in a new tab). No top-page navigation, forms or downloads.
+        sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox"
         allowFullScreen
       />
     </div>

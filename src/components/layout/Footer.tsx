@@ -1,8 +1,8 @@
 import Link from "next/link";
-import { ArrowUp, MapPin, Phone } from "lucide-react";
+import { MapPin, Phone } from "lucide-react";
 import { Logo } from "@/components/ui/Logo";
 import { SocialIcons } from "@/components/ui/SocialIcons";
-import { MAIN_NAV, PAGES, SECTION_IDS } from "@/lib/navigation";
+import { MAIN_NAV, PAGES } from "@/lib/navigation";
 import { CONTACT, DOCTOR, SERVICES } from "@/lib/constants";
 
 // First four services only; the last two are left out of the footer.
@@ -139,15 +139,17 @@ export function Footer() {
         {/* Bottom bar */}
         <div className="flex flex-col gap-4 border-t border-white/15 py-8 text-sm text-white/60 md:flex-row md:items-center md:justify-between">
           <p>© 2026 {DOCTOR.fullName}. All Rights Reserved.</p>
-          <a
-            href={`#${SECTION_IDS.hero}`}
-            className="group inline-flex items-center gap-3 self-start font-medium text-white/80 transition-colors hover:text-white md:self-auto"
-          >
-            Back to top
-            <span className="flex size-9 items-center justify-center rounded-full border border-white/25 transition-colors duration-300 group-hover:border-white group-hover:bg-white group-hover:text-navy">
-              <ArrowUp aria-hidden className="size-4" />
-            </span>
-          </a>
+          <p>
+            Designed and Developed By{" "}
+            <a
+              href="https://nexenstrategy.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-medium text-white/80 underline-offset-4 transition-colors hover:text-white hover:underline"
+            >
+              Nexen Strategy
+            </a>
+          </p>
         </div>
       </div>
     </footer>
